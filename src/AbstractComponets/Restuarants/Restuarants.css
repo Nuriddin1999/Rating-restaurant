@@ -1,0 +1,11 @@
+.restuarant-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 30px;
+}
+
+.restuarant-list__item {
+  width: calc(25% - 2.5px);
+}

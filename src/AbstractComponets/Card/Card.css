@@ -1,0 +1,29 @@
+.restuarant {
+  width: 100%;
+}
+
+img {
+   border-radius: 15px;
+}
+
+.star-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 10px;
+}
+
+.star-list__icon {
+  cursor: pointer;
+}
+
+.star-fill path {
+  fill: gold;
+  stroke: none;
+}
+
+.star-stroke path {
+  fill: none;
+  stroke: gold;
+}
